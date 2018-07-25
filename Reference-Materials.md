@@ -19,7 +19,7 @@ This page will contain a list of relevant links for quantum methods and coding. 
 * [TMP CHEM (quantum chemistry unit,section 9)](https://www.youtube.com/watch?v=93S-9Izr0nI&index=89&list=PLm8ZSArAXicL3jKr_0nHHs5TwfhdkMFhh)
 ## Density functional theory
 ### books
-  * [Introduction to Computational Chemistry](https://www.amazon.com/Introduction-Computational-Chemistry-Frank-Jensen/dp/0470011874)
+  * [Introduction to Computational Chemistry, Jensen](https://www.amazon.com/Introduction-Computational-Chemistry-Frank-Jensen/dp/0470011874)
 This will give a broad overview of all of computational chemistry, but I (Amanda) found this very useful when I was learning about DFT.
 ### videos
 
