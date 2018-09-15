@@ -29,7 +29,7 @@ This will give a broad overview of all of computational chemistry, but I (Amanda
 
 ## C++
 ### books
-  * [The C++ Programming Language, Strousup] (https://www.amazon.com/Programming-Language-hardcover-4th/dp/0321958322/ref=dp_ob_title_bk)
+  * [The C++ Programming Language, Strousup](https://www.amazon.com/Programming-Language-hardcover-4th/dp/0321958322/ref=dp_ob_title_bk)
 The canonical text, a comprehensive overview of the C++ language.
   * [Advanced C++ Programming Styles and Idioms, Coplien](https://www.amazon.com/Advanced-C-Programming-Styles-Idioms/dp/0201548550)
 A (somewhat older) look at idioms common to C++ programming.
